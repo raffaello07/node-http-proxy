@@ -14,7 +14,7 @@ router.use(async (req, res, next) => {
   try {
     const translatedRequest = translateRequest(req);
     const response = await axios({...translatedRequest, httpsAgent});
-    const wrappedResponse = wrapResponse(response.data);
+    const wrappedResponse = wrapResponse(response);
     res.json(wrappedResponse);
   } catch (error) {
     ///console.error('ERROR WHILE CALLING BACKEND', error)
