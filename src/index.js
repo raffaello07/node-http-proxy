@@ -1,4 +1,5 @@
 const express = require('express');
+const cors = require('cors');
 const { json } = require('body-parser');
 const { PORT } = require('./config/env');
 const errorHandler  = require('./middleware/errorHandler');
@@ -8,6 +9,7 @@ const proxyRoutes = require('./routes/proxy');
 const app = express();
 
 // Middleware
+app.use(cors())
 app.use(logger);
 app.use(json());
 
