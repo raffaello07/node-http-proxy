@@ -1,0 +1,26 @@
+{
+  "name": "srd-proxy",
+  "version": "1.0.0",
+  "description": "A RESTful API proxy server that translates incoming HTTP requests to a specified backend URL.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.5",
+    "dotenv": "^17.2.4",
+    "express": "^4.17.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.7"
+  },
+  "keywords": [
+    "proxy",
+    "api",
+    "rest",
+    "server"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
